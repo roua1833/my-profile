@@ -1,0 +1,8 @@
+# my-profile
+echo "# my-profile" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/roua1833/my-profile.git
+git push -u origin main
